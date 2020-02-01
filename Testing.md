@@ -20,16 +20,16 @@ and each distinct one.
 * hover result
 * click result
 
-hover map icon
-click map icon
+* hover map icon
+* click map icon
 
-Go To Component
-click on Go To button
+### Go To Component
+*  click on Go To button
 
-Move Component
+### Move Component
 
-Motion Component
+### Motion Component
 
-Leaflet Layers Component
+### Leaflet Layers Component
 
-Leaflet Zoom Component
+### Leaflet Zoom Component
