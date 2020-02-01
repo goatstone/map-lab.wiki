@@ -1,4 +1,4 @@
-Welcome to the map-lab wiki!
+# Map Lab
 
 ## Naming Conventions for DOM selection
 
