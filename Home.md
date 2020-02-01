@@ -2,7 +2,7 @@
 
 ## Naming Conventions for DOM selection
 
-### data-component-name 
+data-component-name 
 used for identify the compoenent type
 
 ```
