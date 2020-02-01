@@ -2,7 +2,9 @@
 
 ## Naming Conventions for DOM selection
 ```
+
 ### data-component-name 
+
 ```
 used for identify the compoenent type
 
@@ -10,7 +12,9 @@ used for identify the compoenent type
   data-component-name="drawer-container"
 ```
 ```
+
 ### data-id
+
 ```
 used to identify the unique instance
 ```
