@@ -2,5 +2,26 @@
 
 Often in client-side web development, the need arises in which distinct libraries with distinct event systems will have to be incorporated. In a React application, ideally, the state remains the source of truth while the other library follows the state of the main React application. 
 
-T
+This coordination involves a kind of reporting of the status of the secondary app as well as a way for the React state to control the secondary application. In the case of React hooks, these tasks can be taken achieved with two custom React hooks.
+
+### Following are two examples of using the custom hooks:
+
+### useStatus
+```
+  const [subAppStatus, subAppStatusActions] = useSubAppStatus({
+    center: initLatLng,
+    zoomLevel: 12,
+    viewPortRadius: 50000,
+  })
+```
+### useControl
+
+```
+  const [mapControl, actions] = useSubAppControl({
+    moveCenterTo: initLatLng,
+    moveMarkerTo: initLatLng,
+    placeFocusId: null,
+  })
+```
+
 
