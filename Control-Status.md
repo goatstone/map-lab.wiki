@@ -24,4 +24,21 @@ This coordination involves a kind of reporting of the status of the secondary ap
   })
 ```
 
+# useStatus Definition
+
+```
+function useSubAppStatus({ initValue }) {
+  const [status, setStatus] = useState({ a: initValue })
+  const mapStatusActions = {
+    center: aStatus => {
+      setMapStatus(status => Object.assign({}, status, {
+        a: aStatus,
+      }))
+    },
+  }
+  return [status, statusActions]
+}
+
+
+```
 
