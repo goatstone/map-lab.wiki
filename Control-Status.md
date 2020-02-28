@@ -2,7 +2,10 @@
 
 Often in client-side web development, the need arises in which distinct libraries with distinct event systems will have to be incorporated. In a React application, ideally, the state remains the source of truth while the other library follows the state of the main React application. 
 
-This coordination involves a kind of reporting of the status of the secondary app as well as a way for the React state to control the secondary application. In the case of React hooks, these tasks can be achieved with two custom React hooks.
+This coordination involves a kind of reporting of the status of the secondary app as well as a way for the React state to control the secondary application. In the case of React hooks, these tasks can be achieved with two custom React hooks. A **Status** state that represents the status of the application and **Control** state, that offers the ability to control the application. 
+Secondary applications are controlled with control state hooks and report their status. Control components, use the Control hook methods, in addition to the Status hook.
+Secondary applications do not have access to the Control hook.
+
 
 ### Following are two examples of using the custom hooks:
 
