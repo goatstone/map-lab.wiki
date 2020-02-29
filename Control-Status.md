@@ -6,16 +6,14 @@ This coordination involves a kind of reporting of the status of the secondary ap
 
 ### Secondary applications 
 
-* are controlled with control state hooks and report their status. 
-* do not have access to the Control methods.
+* controlled with control state and report their status with status methods. 
+* do not have access to Control methods.
 
 ### Control components
 
-* use the Control hook methods, in addition to the Status hook.
+* uses the Control hook methods, in addition to the Status hook state.
 
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
+### Control goes from Control Components to Secondary Applications
 
 ### Following are two examples of using the custom hooks:
 
