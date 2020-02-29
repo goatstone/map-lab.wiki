@@ -30,7 +30,7 @@ This coordination involves a kind of reporting of the status of the secondary ap
 
 ### useControl
 ```
-  const [subAppControl, subAppActions] = useSubAppControl({
+  const [subAppControl, subAppControlActions] = useSubAppControl({
     moveCenterTo: initLatLng,
   })
 ```
@@ -38,16 +38,16 @@ This coordination involves a kind of reporting of the status of the secondary ap
 ### useStatus Definition
 
 ```
-function useMapAppStatus({ initValue }) {
-  const [status, setMapStatus] = useState({ a: initValue })
-  const mapStatusActions = {
+function useSubAppStatus({ initValue }) {
+  const [subMapstatus, setSubAppStatus] = useState({ a: initValue })
+  const subAppStatusActions = {
     center: aStatus => {
-      setMapStatus(status => Object.assign({}, status, {
+      setSubAppStatus(status => Object.assign({}, status, {
         a: aStatus,
       }))
     },
   }
-  return [status, statusActions]
+  return [subMapstatus, setSubAppStatus]
 }
 
 
@@ -56,11 +56,11 @@ function useMapAppStatus({ initValue }) {
 ### useControl Definition
 
 ```
-function useMapControl(initConfig = {
+function useSubAppControl(initConfig = {
   moveCenterTo: [0, 0],
 }) {
-  const [mapControl, setMapControl] = useState(initConfig)
-  const actions = {
+  const [subAppControl, setSubAppControl] = useState(initConfig)
+  const SubAppControlActions = {
     setMoveCenterBy: moveOffset => (
     setMoveCenterTo: centerTo => (
       setMapControl(c => Object.assign({}, c, {
@@ -68,6 +68,6 @@ function useMapControl(initConfig = {
       }))
     ),
 
-  return [mapControl, actions]
+  return [SubAppControl, SubAppControlActions]
 }
 ```
