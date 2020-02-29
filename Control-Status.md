@@ -25,8 +25,6 @@ This coordination involves a kind of reporting of the status of the secondary ap
 ```
   const [subAppStatus, subAppStatusActions] = useSubAppStatus({
     center: [0, 0],
-    zoomLevel: 12,
-    viewPortRadius: 50000,
   })
 ```
 
@@ -34,12 +32,10 @@ This coordination involves a kind of reporting of the status of the secondary ap
 ```
   const [subAppControl, subAppActions] = useSubAppControl({
     moveCenterTo: initLatLng,
-    moveMarkerTo: initLatLng,
-    itemFocusId: null,
   })
 ```
 
-# useStatus Definition
+### useStatus Definition
 
 ```
 function useSubAppStatus({ initValue }) {
@@ -57,7 +53,7 @@ function useSubAppStatus({ initValue }) {
 
 ```
 
-# useControl Definition
+### useControl Definition
 
 ```
 function useMapControl(initConfig = {
