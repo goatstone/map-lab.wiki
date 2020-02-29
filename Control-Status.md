@@ -13,6 +13,10 @@ This coordination involves a kind of reporting of the status of the secondary ap
 
 * uses the Control hook methods, in addition to the Status hook state.
 
+
+![xx](https://raw.githubusercontent.com/JoseHerminioCollas/map-lab/master/status-control-pattern.svg)
+
+
 ### Control goes from Control Components to Secondary Applications
 
 ### Following are two examples of using the custom hooks:
