@@ -1,1 +1,1 @@
-![xx](../../status-control-pattern.svg)
+![xx](https://raw.githubusercontent.com/JoseHerminioCollas/map-lab/master/status-control-pattern.svg)
