@@ -1,1 +1,1 @@
-!(xx)[./status-control-pattern.svg]
+![xx](./status-control-pattern.svg)
