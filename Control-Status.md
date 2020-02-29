@@ -13,9 +13,6 @@ This coordination involves a kind of reporting of the status of the secondary ap
 
 * use the Control hook methods, in addition to the Status hook.
 
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
 <svg
    xmlns:osb="http://www.openswatchbook.org/uri/2009/osb"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
