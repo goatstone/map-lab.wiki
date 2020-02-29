@@ -57,3 +57,21 @@ function useSubAppStatus({ initValue }) {
 
 ```
 
+# useControl Definition
+
+```
+function useMapControl(initConfig = {
+  moveCenterTo: [0, 0],
+}) {
+  const [mapControl, setMapControl] = useState(initConfig)
+  const actions = {
+    setMoveCenterBy: moveOffset => (
+    setMoveCenterTo: centerTo => (
+      setMapControl(c => Object.assign({}, c, {
+        moveCenterTo: centerTo,
+      }))
+    ),
+
+  return [mapControl, actions]
+}
+```
