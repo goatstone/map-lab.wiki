@@ -13,7 +13,7 @@ This coordination involves a kind of reporting of the status of the secondary ap
 
 * use the Control hook methods, in addition to the Status hook.
 
-
+[Control Status Pattern](https://github.com/JoseHerminioCollas/map-lab/commit/77c620306211d89cfec994fa96824ab14cacc58f)
 
 ### Following are two examples of using the custom hooks:
 
