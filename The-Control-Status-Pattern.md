@@ -1,25 +1,21 @@
-# Control Status
+# The Control Status Pattern
 
-Often in client-side web development, the need arises in which distinct libraries with distinct event systems will have to be incorporated. Ideally, the application has a main source of truth while the other libraries follow the main application. 
+Often in client-side web development, the need arises in which distinct libraries with distinct event systems will have to be incorporated. Ideally, the application has a primary source of truth, while the other libraries follow the main application. 
 
-Coordination of the various parts of an application involves the reporting of status by the secondary or controlled applications. 
+Coordination of the various parts of an application involves functionality to control secondary applications, the reporting of the status of those secondary applications, and a way to reconcile status with what is controlled.
 
-In the case of React hooks, these tasks can be achieved with two custom React hooks. A **Status** state that represents the status of the application and **Control** state, that offers the ability to control the application. 
+## The Control Status Pattern with React Hooks
 
-### Secondary applications 
-
-* controlled with control state and report their status with status methods. 
-* do not have access to Control methods.
+In the case of React hooks, these tasks can be achieved with two custom React hooks. A **Status** state that represents the status of the application and **Control** state, that offers the ability to control secondary applications. 
 
 ### Control components
 
-* uses the Control hook methods, in addition to the Status hook state.
+* uses the Control hook methods to control secondary components.
 
+### Controlled / Secondary components
 
-![xx](https://raw.githubusercontent.com/JoseHerminioCollas/map-lab/master/status-control-pattern.svg)
-
-
-### Control goes from Control Components to Secondary Applications
+* controlled with control state and report their status with status methods. 
+* do not have access to Control methods.
 
 ### Following are two examples of using the custom hooks:
 
