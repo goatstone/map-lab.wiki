@@ -6,16 +6,19 @@ Coordination of the various parts of an application involves functionality to co
 
 ## The Control Status Pattern with React Hooks
 
-In the case of React hooks, these tasks can be achieved with two custom React hooks. A **Status** state that represents the status of the application and **Control** state, that offers the ability to control secondary applications. 
+In the case of React hooks, these tasks can be achieved with two custom React hooks. A **Status** state that represents the status of the application and **Control** state, that offers the ability to control secondary applications. Components are characterized by how they have access to the state. Components are either Control or Controlled components.
 
 ### Control components
 
-* uses the Control hook methods to control secondary components.
+* uses the control state to control
 
 ### Controlled / Secondary components
 
-* controlled with control state and report their status with status methods. 
-* do not have access to Control methods.
+* controlled with the control state  
+* report their status 
+* do not have access to control methods.
+
+ Reconciliation between what is being reported and the existing state of the application can be considered a side effect and reconciled with useEffect.
 
 ### Following are two examples of using the custom hooks:
 
