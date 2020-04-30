@@ -20,16 +20,15 @@ In the case of React hooks, these tasks can be achieved with two custom React ho
 
  Reconciliation between what is being reported and the existing state of the application can be considered a side effect and reconciled with useEffect.
 
-### Following are two examples of using the custom hooks:
+### Following is an example of using the custom hooks:
 
-### useStatus
 ```
-  const [subAppStatus, subAppStatusActions] = useSubAppStatus({
-    center: [0, 0],
-  })
+const initState = { center: [0, 0], zoom: 12 }
+const statusReducer = ( state, action ) => {
+  switch(action.type) P{
+}
+const [ status, statusDispatcher ] = useReducer(statusReducer, initState)
 ```
-
-### useControl
 ```
   const [subAppControl, subAppControlActions] = useSubAppControl({
     moveCenterTo: initLatLng,
