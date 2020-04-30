@@ -25,48 +25,41 @@ In the case of React hooks, these tasks can be achieved with two custom React ho
 ```
 const initState = { center: [0, 0], zoom: 12 }
 const statusReducer = ( state, action ) => {
-  switch(action.type) P{
-}
+  switch(action.type) {
+    case 'center':  return Object.assign({}, state, { center: action.payload }}
+  }}
 const [ status, statusDispatcher ] = useReducer(statusReducer, initState)
-```
-```
-  const [subAppControl, subAppControlActions] = useSubAppControl({
-    moveCenterTo: initLatLng,
-  })
-```
-
-### useStatus Definition
-
-```
-function useSubAppStatus({ initValue }) {
-  const [subMapstatus, setSubAppStatus] = useState({ a: initValue })
-  const subAppStatusActions = {
-    center: aStatus => {
-      setSubAppStatus(status => Object.assign({}, status, {
-        a: aStatus,
-      }))
-    },
+const controlReducer = ( state, action ) => {
+  switch (action.type) {
+    case 'center' { return Object.assign({}, state, { center: action.payload })}
   }
-  return [subMapstatus, setSubAppStatus]
 }
-
-
+const [ control, controlDispatcher ] = useReducer(controlReducer, initState)
+```
+### Reconcile the controler to the status
+```
+useEffect(() => {
+	controlDispatcher({type: 'center',  payload: status.center})
+}, [status.center])
+```
+### Component Usage
+```
+<ControlA
+  controlDispatcher
+/>
+<ControlB
+  controlDispatcher
+/>
+<MapA
+  statusDispatcher
+  control
+/>
+<MapB
+  statusDispatcher
+  control
+/>
+<Info
+  status
+/>
 ```
 
-### useControl Definition
-
-```
-function useSubAppControl(initConfig = {
-  moveCenterTo: [0, 0],
-}) {
-  const [subAppControl, setSubAppControl] = useState(initConfig)
-  const SubAppControlActions = {
-    setMoveCenterTo: centerTo => (
-      setSubAppControl(c => Object.assign({}, c, {
-        moveCenterTo: centerTo,
-      }))
-    )
-
-  return [SubAppControl, SubAppControlActions]
-}
-```
