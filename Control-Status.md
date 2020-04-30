@@ -1,6 +1,6 @@
 # Control Status
 
-Often in client-side web development, the need arises in which distinct libraries with distinct event systems will have to be incorporated. In a React application, ideally, the state remains the source of truth while the other library follows the state of the main React application. 
+Often in client-side web development, the need arises in which distinct libraries with distinct event systems will have to be incorporated. Ideally, the application has a main source of truth while the other libraries follow the state of the main application. 
 
 This coordination involves a kind of reporting of the status of the secondary app as well as a way for the React state to control the secondary application. In the case of React hooks, these tasks can be achieved with two custom React hooks. A **Status** state that represents the status of the application and **Control** state, that offers the ability to control the application. 
 
